@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrightSmile Dental Clinic | Healthy Smiles Start Here</title>
+    <meta name="description" content="Modern, gentle dental care for the whole family. Book your appointment at BrightSmile Dental Clinic today.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CDNs -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-[#2F80ED] rounded-xl flex items-center justify-center text-white">
+                    <i data-lucide="sparkles"></i>
+                </div>
+                <span class="font-poppins font-bold text-xl tracking-tight text-slate-900">BrightSmile</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                <a href="#services" class="hover:text-[#2F80ED] transition-colors">Services</a>
+                <a href="#about" class="hover:text-[#2F80ED] transition-colors">About</a>
+                <a href="#team" class="hover:text-[#2F80ED] transition-colors">Our Team</a>
+                <a href="#contact" class="px-5 py-2.5 bg-[#2F80ED] text-white rounded-full hover:bg-blue-600 transition-all shadow-sm">Book Appointment</a>
+            </div>
+
+            <button class="md:hidden text-slate-900">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="hero-content">
+                <span class="inline-block px-4 py-1.5 bg-[#E8F8F5] text-[#27AE60] rounded-full text-xs font-bold uppercase tracking-wider mb-6">Now Accepting New Patients</span>
+                <h1 class="font-poppins text-5xl lg:text-7xl font-bold text-slate-900 leading-[1.1] mb-6">
+                    Healthy Smiles <br><span class="text-[#2F80ED]">Start Here</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-10 max-w-lg leading-relaxed">
+                    Modern, gentle dental care for the whole family. Experience pain-free treatments in a calming, state-of-the-art environment.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="px-8 py-4 bg-[#2F80ED] text-white rounded-full font-semibold hover:shadow-lg hover:-translate-y-0.5 transition-all">Book Appointment</a>
+                    <a href="#services" class="px-8 py-4 bg-white border border-slate-200 text-slate-700 rounded-full font-semibold hover:bg-slate-50 transition-all">View Services</a>
+                </div>
+            </div>
+            <div class="relative hero-image">
+                <div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=2000" alt="Modern Dental Clinic" class="w-full h-full object-cover">
+                </div>
+                <!-- Decorative element -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
+                    <div class="flex items-center gap-4">
+                        <div class="flex -space-x-2">
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-200"></div>
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-300"></div>
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-400"></div>
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold">5,000+ Happy Patients</p>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                                <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="py-12 border-y border-slate-100 bg-slate-50/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-[#2F80ED] shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <p class="text-sm font-semibold text-slate-700 leading-tight">Advanced Dental<br>Technology</p>
+                </div>
+                <div class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-[#2F80ED] shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="award"></i>
+                    </div>
+                    <p class="text-sm font-semibold text-slate-700 leading-tight">Experienced Dental<br>Specialists</p>
+                </div>
+                <div class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-[#2F80ED] shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <p class="text-sm font-semibold text-slate-700 leading-tight">Comfortable &<br>Hygienic Clinic</p>
+                </div>
+                <div class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-[#2F80ED] shadow-sm group-hover:scale-110 transition-transform">
+                        <i data-lucide="heart"></i>
+                    </div>
+                    <p class="text-sm font-semibold text-slate-700 leading-tight">Trusted by<br>Hundreds</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-poppins text-3xl md:text-4xl font-bold text-slate-900 mb-4">Comprehensive Oral Care</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">We provide a wide range of dental services using the latest techniques to ensure your comfort and long-term health.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="services-grid">
+                <!-- Service cards injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="py-24 bg-[#F5F7FA]">
+        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+            <div class="order-2 lg:order-1">
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800" class="rounded-2xl shadow-lg mt-8" alt="Clinic Interior">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800" class="rounded-2xl shadow-lg" alt="Dental Equipment">
+                </div>
+            </div>
+            <div class="order-1 lg:order-2">
+                <h2 class="font-poppins text-3xl md:text-4xl font-bold text-slate-900 mb-6">Dedicated to Your Smile</h2>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    BrightSmile Dental Clinic is a modern practice dedicated to providing high-quality dental care in a comfortable and friendly environment. 
+                </p>
+                <p class="text-slate-600 mb-8 leading-relaxed">
+                    Our experienced team uses advanced technology to deliver safe, gentle, and effective treatments for patients of all ages. We focus on patient comfort, transparency, and long-term oral health.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="flex items-start gap-3">
+                        <div class="mt-1 text-[#27AE60]"><i data-lucide="check-circle-2" class="w-5 h-5"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-900">Innovation</h4>
+                            <p class="text-sm text-slate-500">Latest dental AI & imaging</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="mt-1 text-[#27AE60]"><i data-lucide="check-circle-2" class="w-5 h-5"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-900">Gentleness</h4>
+                            <p class="text-sm text-slate-500">Pain-free procedure focus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Team -->
+    <section id="team" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-poppins text-3xl md:text-4xl font-bold text-slate-900 mb-4">Meet Our Experts</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Our doctors combine years of clinical experience with a passion for patient care.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8" id="team-grid">
+                <!-- Team cards injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-[#E8F8F5]/30 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-poppins text-3xl md:text-4xl font-bold text-slate-900 mb-4">What Our Patients Say</h2>
+                <div class="flex justify-center gap-1 text-yellow-400">
+                    <i data-lucide="star" class="fill-current"></i>
+                    <i data-lucide="star" class="fill-current"></i>
+                    <i data-lucide="star" class="fill-current"></i>
+                    <i data-lucide="star" class="fill-current"></i>
+                    <i data-lucide="star" class="fill-current"></i>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8" id="testimonials-grid">
+                <!-- Testimonials injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Form -->
+    <section id="contact" class="py-24">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="bg-white rounded-[2.5rem] shadow-2xl border border-slate-100 overflow-hidden grid lg:grid-cols-5">
+                <div class="lg:col-span-2 bg-[#2F80ED] p-12 text-white">
+                    <h2 class="font-poppins text-3xl font-bold mb-6">Schedule Your Visit</h2>
+                    <p class="text-blue-100 mb-12">Take the first step towards a healthier, brighter smile today. Our team will contact you shortly to confirm.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                                <i data-lucide="phone" class="w-5 h-5"></i>
+                            </div>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <span>info@brightsmiledental.com</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <span>123 Main Street, Downtown Medical District</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-3 p-12">
+                    <form id="appointment-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-sm font-semibold text-slate-700">Full Name</label>
+                                <input type="text" name="name" placeholder="John Doe" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F80ED] focus:border-transparent transition-all">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-semibold text-slate-700">Phone Number</label>
+                                <input type="tel" name="phone" placeholder="(555) 000-0000" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F80ED] focus:border-transparent transition-all">
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-sm font-semibold text-slate-700">Email Address</label>
+                                <input type="email" name="email" placeholder="john@example.com" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F80ED] focus:border-transparent transition-all">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-sm font-semibold text-slate-700">Select Service</label>
+                                <select name="service" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F80ED] focus:border-transparent transition-all appearance-none bg-white">
+                                    <option value="" disabled selected>Choose a service</option>
+                                    <option>Teeth Cleaning & Preventive Care</option>
+                                    <option>Teeth Whitening</option>
+                                    <option>Dental Implants</option>
+                                    <option>Braces & Orthodontics</option>
+                                    <option>Root Canal Treatment</option>
+                                    <option>Cosmetic Dentistry</option>
+                                    <option>Dental Checkup</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-semibold text-slate-700">Preferred Date</label>
+                            <input type="date" name="date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F80ED] focus:border-transparent transition-all">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-semibold text-slate-700">Message (Optional)</label>
+                            <textarea name="message" rows="3" placeholder="Tell us about your concerns..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#2F80ED] focus:border-transparent transition-all resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-[#27AE60] text-white rounded-xl font-bold text-lg hover:bg-[#219150] shadow-lg shadow-green-200 transition-all">Book Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 pt-20 pb-10 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-[#2F80ED] rounded-lg flex items-center justify-center text-white">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-poppins font-bold text-xl tracking-tight">BrightSmile</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                        Providing comprehensive oral healthcare services for individuals and families in the City Center district.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#2F80ED] transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#2F80ED] transition-colors"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#2F80ED] transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Our Services</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Meet the Team</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Patient Stories</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Clinic Hours</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="flex justify-between"><span>Mon - Fri</span> <span>9am - 6pm</span></li>
+                        <li class="flex justify-between"><span>Saturday</span> <span>10am - 4pm</span></li>
+                        <li class="flex justify-between"><span>Sunday</span> <span class="text-red-400">Closed</span></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6">Find Us</h4>
+                    <div class="rounded-xl overflow-hidden grayscale opacity-70 h-32 mb-4 bg-slate-800">
+                        <div class="w-full h-full flex items-center justify-center">
+                            <i data-lucide="map" class="w-8 h-8 text-slate-600"></i>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500 text-center italic">123 Main Street, Downtown Medical District</p>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-xs">© 2026 BrightSmile Dental Clinic. All rights reserved.</p>
+                <div class="flex gap-6 text-xs text-slate-500">
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
